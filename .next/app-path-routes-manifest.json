@@ -1,0 +1,5 @@
+{
+  "/api/v1/match/route": "/api/v1/match",
+  "/_not-found/page": "/_not-found",
+  "/page": "/"
+}

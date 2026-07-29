@@ -1,0 +1,33 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-f0c2c09927d1d75a.js",
+      "static/chunks/4bd1b696-4f11809492e41fad.js",
+      "static/chunks/684-6974801d2f076eb3.js",
+      "static/chunks/main-app-f0de11ab077942ac.js",
+      "static/chunks/app/_not-found/page-c1213b974970576b.js"
+    ],
+    "/api/v1/match/route": [
+      "static/chunks/webpack-f0c2c09927d1d75a.js",
+      "static/chunks/4bd1b696-4f11809492e41fad.js",
+      "static/chunks/684-6974801d2f076eb3.js",
+      "static/chunks/main-app-f0de11ab077942ac.js",
+      "static/chunks/app/api/v1/match/route-92919253b93360f2.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-f0c2c09927d1d75a.js",
+      "static/chunks/4bd1b696-4f11809492e41fad.js",
+      "static/chunks/684-6974801d2f076eb3.js",
+      "static/chunks/main-app-f0de11ab077942ac.js",
+      "static/css/59a5fe74cbdbc341.css",
+      "static/chunks/app/layout-06205faef6e6c725.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-f0c2c09927d1d75a.js",
+      "static/chunks/4bd1b696-4f11809492e41fad.js",
+      "static/chunks/684-6974801d2f076eb3.js",
+      "static/chunks/main-app-f0de11ab077942ac.js",
+      "static/chunks/app/page-04e9b4931914e2c2.js"
+    ]
+  }
+}
